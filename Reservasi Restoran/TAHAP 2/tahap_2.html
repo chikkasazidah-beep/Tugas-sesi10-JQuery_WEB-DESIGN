@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <link rel="stylesheet" href="style2.css">
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 CRUD Reservasi</h1>
+            <p>Create, Read, Update, Delete</p>
+        </header>
+
+        <div class="form-box">
+            <h2>Form Reservasi</h2>
+            <input type="hidden" id="editId">
+            <input type="text" id="inputName" placeholder="Nama" required>
+            <input type="tel" id="inputPhone" placeholder="Telepon" required>
+            <input type="date" id="inputDate" required>
+            <select id="inputStatus">
+                <option value="Menunggu">Menunggu</option>
+                <option value="Dikonfirmasi">Dikonfirmasi</option>
+            </select>
+            <div class="buttons">
+                <button id="saveBtn">💾 Simpan</button>
+                <button id="clearBtn" style="background: #6c757d;">🗑️ Clear</button>
+            </div>
+        </div>
+
+        <div class="table-box">
+            <h2>Data Reservasi</h2>
+            <input type="text" id="searchInput" placeholder="🔍 Cari nama...">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama</th>
+                        <th>Tanggal</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <!-- Data from JS -->
+                </tbody>
+            </table>
+            <div class="stats">
+                Total: <span id="totalCount">0</span> | 
+                Hari ini: <span id="todayCount">0</span>
+            </div>
+        </div>
+
+        <footer>CRUD</footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

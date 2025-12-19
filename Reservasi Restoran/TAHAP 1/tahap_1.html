@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Dasar</title>
+    <link rel="stylesheet" href="style1.css">
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌹 Rose Café</h1>
+            <p>Event Dasar jQuery</p>
+        </header>
+
+        <div class="menu-categories">
+            <button class="cat-btn active" data-cat="all">All</button>
+            <button class="cat-btn" data-cat="food">🍔 Food</button>
+            <button class="cat-btn" data-cat="drink">🍹 Drink</button>
+        </div>
+
+        <div class="menu-grid" id="menuContainer">
+            <!-- Menu items loaded by JS -->
+        </div>
+
+        <div class="form-box">
+            <h2>📅 Reservasi</h2>
+            <input type="text" id="name" placeholder="Nama" required>
+            <input type="date" id="date" required>
+            <select id="time">
+                <option value="">Pilih Waktu</option>
+                <option>10:00</option>
+                <option>12:00</option>
+                <option>18:00</option>
+            </select>
+            <button id="reserveBtn">Reservasi</button>
+        </div>
+
+        <div class="selected-box">
+            <h3>Menu Terpilih:</h3>
+            <div id="selectedItems"></div>
+            <div class="total">Total: Rp <span id="total">0</span></div>
+        </div>
+
+        <footer>Event Dasar</footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

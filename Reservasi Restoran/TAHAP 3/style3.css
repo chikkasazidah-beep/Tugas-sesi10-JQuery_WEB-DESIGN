@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fff5f5, #ffe4e6);
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+header {
+    background: linear-gradient(135deg, #ff1493, #c71585);
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(255, 20, 147, 0.3);
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+.section {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 2px solid #ffb6c1;
+    box-shadow: 0 4px 10px rgba(255, 105, 180, 0.1);
+}
+
+h2 {
+    color: #c71585;
+    margin-bottom: 15px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    background: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #db7093;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(255, 105, 180, 0.2);
+}
+
+.anim-box {
+    background: linear-gradient(135deg, #ffe4ec, #ffcfe1);
+    border: 2px dashed #ff1493;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    color: #c71585;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #ffb6c1;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+input:focus {
+    border-color: #ff1493;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 105, 180, 0.2);
+}
+
+.error {
+    color: #dc3545;
+    font-size: 0.9rem;
+    min-height: 20px;
+    margin-bottom: 10px;
+}
+
+.notification {
+    background: white;
+    border-left: 5px solid;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    animation: slideIn 0.3s;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+}
+
+.success { border-color: #28a745; }
+.warning { border-color: #ffc107; }
+.error { border-color: #dc3545; }
+
+footer {
+    text-align: center;
+    color: #c71585;
+    margin-top: 20px;
+}

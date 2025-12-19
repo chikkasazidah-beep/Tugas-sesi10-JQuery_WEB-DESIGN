@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaksi Lanjut</title>
+    <link rel="stylesheet" href="style3.css">
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Interaksi Lanjutan</h1>
+            <p>Validasi, Notifikasi</p>
+        </header>
+
+        <div class="section">
+            <h2>✅ Validasi</h2>
+            <input type="text" id="valName" placeholder="Nama (min 3 huruf)">
+            <div id="nameError" class="error"></div>
+            
+            <input type="email" id="valEmail" placeholder="Email">
+            <div id="emailError" class="error"></div>
+            
+            <button id="validateBtn">Validasi</button>
+        </div>
+
+        <div class="section">
+            <h2>🔔 Notifikasi</h2>
+            <div class="controls">
+                <button class="notif-btn" data-type="success">Success</button>
+                <button class="notif-btn" data-type="warning">Warning</button>
+                <button class="notif-btn" data-type="error">Error</button>
+            </div>
+            <div id="notifArea"></div>
+        </div>
+
+        <footer>Interaksi Lanjutan</footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
